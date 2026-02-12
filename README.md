@@ -12,12 +12,4 @@
 ## 🛠 사용 기술
 - **Language:** Python
 - **Framework:** Streamlit
-- **LLM/Library:** [사용한 라이브러리 예: OpenAI GPT-4, LangChain 등 입력]
-- **Deployment:** Streamlit Cloud (예정)
-
-## 🚀 시작하기
-
-### 1. 저장소 복제
-```bash
-git clone [https://github.com/](https://github.com/)[새유저네임]/DataLaw-Chatbot.git
-cd DataLaw-Chatbot
+- **LLM/Library:** LangChain
